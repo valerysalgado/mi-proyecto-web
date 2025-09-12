@@ -15,7 +15,7 @@ El sitio web tiene como propósito mostrar una tienda en línea de juguetes educ
 
 # Despliegue
 El proyecto está publicado en **Vercel** y disponible en el siguiente enlace:  
- [Visitar sitio en línea](https://mi-proyecto-web.vercel.app)  
+ [Visitar sitio en línea](mi-proyecto-web-delta.vercel.app)  
 
 
 # Repositorio
